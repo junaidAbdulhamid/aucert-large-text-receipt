@@ -1,0 +1,7 @@
+[
+  {"screen":"Cart","control":"review","intended":"Review your order","baseline":"Review your order","large":"Review your order"},
+  {"screen":"Checkout","control":"confirm","intended":"Confirm pickup location","baseline":"Confirm pickup location","large":"Confirm pickup…"},
+  {"screen":"Order details","control":"receipt","intended":"View receipt","baseline":"View receipt","large":""},
+  {"screen":"Order details","control":"help","intended":"Contact support","baseline":"Contact support","large":null},
+  {"screen":"Cart","control":"remove","intended":"Remove item","baseline":"Delete item","large":"Delete item"}
+]
